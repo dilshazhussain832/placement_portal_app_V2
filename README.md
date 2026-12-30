@@ -2,7 +2,7 @@
 
 ## 📖 Overview
 
-Brief description of the project.
+An end-to-end campus recruitment platform built for the IIT Madras BS Degree (Modern Application Development II — S Grade). Connects Students, Companies, and Administrators with role-based authentication, placement drive approval workflows, resume uploads, shortlisting, interview management, admin analytics, Redis caching, and Celery Beat scheduled background jobs (CSV exports, daily reminders, and monthly reports).
 
 ---
 
